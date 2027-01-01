@@ -1,0 +1,469 @@
+{
+  "answers": {
+    "check_api": {
+      "dispatch": {
+        "all": "all",
+        "auto": "single",
+        "sweep": "sweep"
+      },
+      "exact_scale_cases": 9,
+      "fields": 15,
+      "invalid_vectors": 90,
+      "status": "pass"
+    },
+    "check_boxes": {
+      "by_dimension": {
+        "1": {
+          "cases": 809,
+          "complete_words": 10726,
+          "leaves": 809,
+          "nodes": 809,
+          "terms": 12265
+        },
+        "2": {
+          "cases": 809,
+          "complete_words": 10726,
+          "leaves": 1081,
+          "nodes": 1353,
+          "round_ends": 108,
+          "terms": 12265
+        },
+        "3": {
+          "cases": 809,
+          "complete_words": 10726,
+          "leaves": 1485,
+          "nodes": 2161,
+          "round_ends": 198,
+          "terms": 12265
+        },
+        "4": {
+          "cases": 809,
+          "complete_words": 10726,
+          "idle_round_ends": 11,
+          "leaves": 2042,
+          "nodes": 3275,
+          "round_ends": 260,
+          "terms": 12265
+        }
+      },
+      "generic_signed": {
+        "grid_points": 2332,
+        "idle_round_ends": 2,
+        "instances": 15,
+        "invalid_rejected": 8,
+        "iterator_regression": 1,
+        "leaves": 112,
+        "nodes": 209,
+        "round_ends": 48
+      },
+      "scope": "finite synthetic checks, not a benchmark",
+      "status": "pass"
+    },
+    "check_budget": {
+      "abstract_regions": 6926,
+      "examples": {
+        "forty": {
+          "101/47": "0",
+          "21/10": "69",
+          "3": "-1200"
+        },
+        "leave_one_out": -146,
+        "nonconvex": [
+          -36,
+          -22,
+          -10
+        ],
+        "reverse_21_over_10": 6845,
+        "seven": [
+          -58,
+          -64,
+          -56,
+          2,
+          -2,
+          -6
+        ]
+      },
+      "invalid_requests_rejected": 16,
+      "maximum_visits": 17,
+      "records": {
+        "directed": 14,
+        "fixed_budgets": 286,
+        "groups": 106,
+        "ordered_triples": 36,
+        "strict_thresholds": 935
+      },
+      "status": "pass"
+    },
+    "check_caps": {
+      "conflict": [
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "exact_inputs": {
+        "rejected_types": 14,
+        "targets": [
+          1,
+          1
+        ]
+      },
+      "grids": 806,
+      "one_value_and_witness": 2418,
+      "path_peaks": 27672,
+      "paths": 9224,
+      "rejected": 6,
+      "status": "pass",
+      "two_value_and_witness": 3224
+    },
+    "check_continuous": {
+      "additional": {
+        "cases": 5,
+        "cases_with_lp": 5,
+        "certificates": 15,
+        "empty_control_cases": 0,
+        "hand_values": 5,
+        "lp_completion_scores": 366,
+        "misleading_completions": 1,
+        "orders": 13,
+        "primal_dual_checks": 40,
+        "witness_completion_scores": 129
+      },
+      "original": {
+        "cases": 27,
+        "cases_with_lp": 25,
+        "certificates": 81,
+        "empty_control_cases": 2,
+        "hand_values": 13,
+        "lp_completion_scores": 6991,
+        "orders": 316,
+        "primal_dual_checks": 1298,
+        "witness_completion_scores": 360
+      },
+      "status": "pass"
+    },
+    "check_dag": {
+      "negative_control": [
+        0,
+        -1
+      ],
+      "paths": 212,
+      "reachable": 143,
+      "status": "pass",
+      "ties": 12,
+      "unreachable": 52
+    },
+    "check_examples": {
+      "eight": {
+        "full_scores": [
+          -4,
+          0,
+          0,
+          4
+        ],
+        "paths": 15,
+        "winners": [
+          "MM",
+          "LM",
+          "MR",
+          "LR"
+        ],
+        "witness": [
+          6,
+          7,
+          36,
+          37,
+          -3,
+          46,
+          37,
+          7
+        ]
+      },
+      "insertion": {
+        "default_scores": [
+          -2,
+          -2,
+          2,
+          2
+        ],
+        "default_t": [
+          1,
+          1,
+          22,
+          23
+        ],
+        "exact_t": [
+          1,
+          10,
+          22,
+          44
+        ],
+        "path_scores": [
+          -2,
+          -20,
+          2,
+          -46
+        ]
+      },
+      "one_cap": {
+        "cost": 35,
+        "mQ": 29,
+        "paths": 36,
+        "word": [
+          1,
+          1,
+          10,
+          -10,
+          1,
+          1,
+          1,
+          1,
+          9
+        ]
+      },
+      "status": "pass",
+      "triples": {
+        "aligned": [
+          2,
+          0,
+          2
+        ],
+        "fixed": [
+          2,
+          0,
+          2
+        ],
+        "no_anchor": [
+          -4,
+          -4,
+          -4
+        ],
+        "one_anchor": [
+          -4,
+          -6,
+          -4
+        ],
+        "released": [
+          6,
+          4,
+          6
+        ],
+        "tied": [
+          -2,
+          -2,
+          -4
+        ]
+      }
+    },
+    "check_forty": {
+      "certificates": 45,
+      "h1_zero_tail": [
+        "1504",
+        "1468"
+      ],
+      "h21_10_best17_full_reverse": [
+        "-146",
+        "69",
+        "6845"
+      ],
+      "h_values": 36,
+      "omissions": 648,
+      "paths_17": 4537567650,
+      "paths_18": 9075135300,
+      "roots": [
+        "751/375",
+        "101/47"
+      ],
+      "status": "pass",
+      "switches": 9
+    },
+    "check_grids": {
+      "additional_plateau_controls": 3,
+      "extra": {
+        "complete_orders": 2355,
+        "grids": 19,
+        "infeasible": 488,
+        "pairs": 2260,
+        "recovered_paths": 57
+      },
+      "forty": {
+        "grids": 1,
+        "infeasible": 18378,
+        "pairs": 35739,
+        "recovered_paths": 3
+      },
+      "main": {
+        "complete_orders": 147326,
+        "grids": 4235,
+        "infeasible": 74118,
+        "pairs": 498099,
+        "recovered_paths": 12705
+      },
+      "status": "pass",
+      "total": {
+        "complete_orders": 149681,
+        "grids": 4255,
+        "infeasible": 92984,
+        "pairs": 536098,
+        "recovered_paths": 12765
+      }
+    },
+    "check_insertion": {
+      "counts": {
+        "cases": 33884,
+        "positions": 153184
+      },
+      "status": "pass"
+    },
+    "check_interfaces": {
+      "fixed_root_vs_correct": [
+        12,
+        5
+      ],
+      "graph_cases": 702,
+      "inverted_optima": 114,
+      "labeled_interleavings": 17574,
+      "optimal_trees": 1332,
+      "ratio_cases": 32,
+      "status": "pass",
+      "trees": 50598,
+      "unshifted_vs_correct": [
+        0,
+        1
+      ],
+      "weighted_costs_at_six": [
+        101,
+        46
+      ]
+    },
+    "check_lower": {
+      "facets": {
+        "boundary_patches": 872,
+        "distinct_per_order": {
+          "2": 2,
+          "3": 6,
+          "4": 24,
+          "5": 120,
+          "6": 720
+        },
+        "strict_sign_tests": 2616
+      },
+      "gaps": {
+        "cases": 1344,
+        "close": 1256,
+        "separated": 88
+      },
+      "status": "pass"
+    },
+    "check_peaks": {
+      "controls": {
+        "plateau_correct": -1,
+        "plateau_wrong_path_rescored": 0,
+        "true_min_peak": 0,
+        "two_extreme_peaks": [
+          1,
+          1
+        ]
+      },
+      "extra": {
+        "constant_terms": 11,
+        "equal_extremes_but_variable": 0,
+        "grids": 4,
+        "locally_ordered": 24,
+        "peak_pairs": 28,
+        "positive_above_endpoints": 1,
+        "words": 143
+      },
+      "forty": {
+        "caps": 77,
+        "lower_upper_at_zero": [
+          495,
+          945
+        ],
+        "positions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        "scaled_peak": 495,
+        "scaled_value": -345
+      },
+      "scope": "constructed only",
+      "status": "pass",
+      "ternary": {
+        "constant_terms": 26463,
+        "equal_extremes_but_variable": 296,
+        "grids": 4235,
+        "locally_ordered": 30255,
+        "peak_pairs": 29645,
+        "positive_above_endpoints": 200,
+        "words": 147326
+      }
+    },
+    "check_strict": {
+      "directions": 64760,
+      "fixed_p_n": 378,
+      "label_break": 247446,
+      "labels": 338065,
+      "one_side_only": 33420,
+      "optima": 763840,
+      "outer": 548175,
+      "p0": 450,
+      "profiles": 52521,
+      "raw": 8873285,
+      "sharp": 516,
+      "status": "pass",
+      "tasks": 413882,
+      "triples": 85100,
+      "unique": 195825
+    },
+    "demo": "1. Seven stations. Labels are forecast differences.\n   Requested      Hypothetical readings       Guarantee\n   17             -26                         -58/21\n   18             -25                         -64/21\n   23             23                          -8/3\n   17, 18         -26, -25                    2/21\n   17, 23         -26, 23                     -2/21\n   18, 23         -25, 23                     -2/7\n   Smallest successful budget: 2\n   One complete worst case: 0, -29, -26, -25, -29, 24, 0\n   The best single request cannot be in the successful pair.\n\n2. Forty stations. The last four records remain inaccessible.\n   h = 21/10    best Q with 17 = -73/390       best Q with 18 = 23/260\n   h = 101/47   best Q with 17 = -2578/9165    best Q with 18 = 0\n   h = 3        best Q with 17 = -374/195      best Q with 18 = -20/13\n   A zero score fails the strict inequality.\n\nPositive answers describe a possibility, not a retrieval probability.\nReadings are mathematical witnesses, never imputed observations."
+  },
+  "schema": 1,
+  "sha256": {
+    "check_api.py": "aa8b3ce06ba6d193fbd81332a4d64fe9c04b5bb485e7a1d4221990f40c6ac7a6",
+    "check_boxes.py": "6cdfbd39a3fde8253e68137c729f5e486ce8aeebab3d783e104dba6d4a5e8aa7",
+    "check_budget.py": "8502d71d09ff3af30026be109de0e729d23eb5a7ed3e4cd12d58b3689baa408f",
+    "check_caps.py": "a57f218b8f8d117d8c67e3bfba51eb02a8d5ee06a494eead4f8507ec612cbb80",
+    "check_continuous.py": "8f253db607c0312afaf8eca1e6e3aef1f5d6a681b92b1713aaf241cd126bb6c7",
+    "check_dag.py": "c00b363be5e46fb8e74e0405e410f7c4f07466912d6e8d0b10cb1f7ba291dfeb",
+    "check_examples.py": "6da646c9bdfaee8bbcafa788d402a4d1303ac27db5dc4915fc09efeedf2ad8ab",
+    "check_forty.py": "0caf9d4d6363489012cdfbfaff1101d893fc54830d52baef3bae9cec0c847406",
+    "check_grids.py": "55bc20990c2e9031548783e1dfe5fc5ad0e335cad522b58e48bbd79111422f7f",
+    "check_insertion.py": "24387ba15f044b05e95a34ab45bfa349bdc62e8becaea3a4fb04a3f94f6f1873",
+    "check_interfaces.py": "bbedefb28fa347b6dad75a8f6f2cf3bc95cc7e0434ab8393285cddc7a7880a6f",
+    "check_lower.py": "281b16d2e0e688215fed8b0dfee1b0ff0d8407ce2c492d7106a9376d772768ac",
+    "check_peaks.py": "dd66862391aec0fcb7d1939f1b110fd2ae7b5def08d55cb20b1da5356e87f54a",
+    "check_strict.py": "94238064816a11e19ebc5accf71477db6b5a358ae09aed8dc923da49939758df",
+    "demo.py": "a787beceff8ee1841a5aac748b65265776f50bea7c09b375094cb04a89009a27",
+    "descending.py": "9aba8e3f8dab896df807479c712fe89a5b9bdd317d34cc82b7c055261cfa4c8e",
+    "recovery.py": "e71ef13d2cfdc0f8a5dc5383fd90d884a89591b35c6c6bd742e86dc836762d63",
+    "verify.py": "8df205b6094f0948cb41cbc73dfc86f15b4b1a4df8984fc59365061e414332c2"
+  }
+}

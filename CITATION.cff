@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this version for computed results and cite the research report separately for mathematical claims."
+type: software
+title: "Record budgets for pairwise forecast comparisons"
+authors:
+  - family-names: "REN"
+    given-names: "Xiyu"
+    affiliation: "School of Civil Engineering and Transportation, South China University of Technology"
+version: "1.0.0"
+license: MIT
+abstract: "Exact Python algorithms for forecast evaluation with missing reference data. Find the smallest set of records that could certify a strict pairwise error advantage despite the remaining gaps. Includes constructed examples and reproducible checks."
+keywords:
+  - forecast evaluation
+  - missing data
+  - pairwise comparisons
+  - model selection
+  - combinatorial optimization
+  - exact arithmetic
