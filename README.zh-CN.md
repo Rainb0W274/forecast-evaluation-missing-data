@@ -4,6 +4,8 @@
 
 假设两个模型都预测了七个监测站的变化。四站有实测参照，三站缺档，预算只够查两站。现在想知道，查回哪两站，才有可能证明第二个模型更准，即使最后一站的读数对它最不利？
 
+[研究报告](https://doi.org/10.5281/zenodo.25863239) · [英文 PDF](https://zenodo.org/records/25863239/files/record-budgets-1.0.0.pdf) · [软件 DOI](https://doi.org/10.5281/zenodo.25863240) · [下载 v1.0.0](https://zenodo.org/records/25863240/files/forecast-evaluation-missing-data-1.0.0.zip) · [版本说明](https://github.com/Rainb0W274/forecast-evaluation-missing-data/releases/tag/v1.0.0)
+
 这套程序可以在查档前排除注定不够的预算。它也会给出一组可能成功的读数，让你能把数字代回公式检验。真实档案里会不会出现这些读数，仍然未知。
 
 ## 单独最有用的一站，为什么不在最佳组合里？

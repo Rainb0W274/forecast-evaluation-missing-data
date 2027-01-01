@@ -8,6 +8,11 @@ authors:
     affiliation: "School of Civil Engineering and Transportation, South China University of Technology"
 version: "1.0.0"
 license: MIT
+doi: "10.5281/zenodo.25863240"
+date-released: "2027-01-01"
+repository-code: "https://github.com/Rainb0W274/forecast-evaluation-missing-data"
+url: "https://github.com/Rainb0W274/forecast-evaluation-missing-data/releases/tag/v1.0.0"
+commit: "0e582532834efe6878ee92352f47a1c03b7cdbb1"
 abstract: "Exact Python algorithms for forecast evaluation with missing reference data. Find the smallest set of records that could certify a strict pairwise error advantage despite the remaining gaps. Includes constructed examples and reproducible checks."
 keywords:
   - forecast evaluation
@@ -16,3 +21,13 @@ keywords:
   - model selection
   - combinatorial optimization
   - exact arithmetic
+references:
+  - type: report
+    title: "Exact recovery budgets for pairwise forecast comparisons with missing references"
+    authors:
+      - family-names: "REN"
+        given-names: "Xiyu"
+    year: 2027
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25863239"
+    url: "https://doi.org/10.5281/zenodo.25863239"

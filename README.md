@@ -4,6 +4,8 @@
 
 **Could recovering just two missing records settle which forecast wins?** This Python package computes the smallest number of records that could establish a specified advantage, even if every remaining gap took its least favorable value.
 
+[Research report](https://doi.org/10.5281/zenodo.25863239) · [PDF](https://zenodo.org/records/25863239/files/record-budgets-1.0.0.pdf) · [Software DOI](https://doi.org/10.5281/zenodo.25863240) · [Download v1.0.0](https://zenodo.org/records/25863240/files/forecast-evaluation-missing-data-1.0.0.zip) · [Release notes](https://github.com/Rainb0W274/forecast-evaluation-missing-data/releases/tag/v1.0.0)
+
 Use it before searching an archive. If a budget fails the test, no set of that size can certify the chosen margin under the model. If it passes, you get a set of records and a concrete example of readings that would suffice. The archive may contain different values.
 
 ## Why the best single record can be the wrong first choice
